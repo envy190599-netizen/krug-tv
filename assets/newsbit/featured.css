@@ -1,0 +1,89 @@
+/* Newsbit by Themefisher. Featured story styles from theme/css/style.css. MIT, see LICENSE.txt. */
+.featured-posts {
+  padding: 20px 0;
+}
+.featured-posts .second-post {
+  margin-top: 10px;
+}
+
+.featured-slider .item {
+  min-height: 477px;
+  position: relative;
+  background-position: 50% 50%;
+  background-size: cover;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+}
+@media (max-width: 991px) {
+  .featured-slider .item {
+    min-height: 296px;
+  }
+}
+@media (max-width: 767px) {
+  .featured-slider .item {
+    margin-bottom: 20px;
+  }
+}
+.featured-slider .item:before {
+  content: " ";
+  position: absolute;
+  display: block;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  bottom: 0;
+  left: 0;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0.85) 100%);
+}
+.featured-slider .post-content {
+  padding: 30px;
+  transition: all 0.3s ease;
+  position: absolute;
+  z-index: 9;
+  bottom: 0;
+}
+.featured-slider .slider-post-title {
+  margin-bottom: 0;
+}
+.featured-slider .slider-post-title a {
+  color: #fff;
+}
+
+.post-featured-style {
+  min-height: 230px;
+  margin-bottom: 15px;
+  position: relative;
+  width: 100%;
+  border-radius: 4px;
+  background-size: cover;
+  transition: all 300ms ease-in-out;
+}
+.post-featured-style .post-content {
+  padding: 30px;
+  transition: all 0.3s ease;
+  position: absolute;
+  z-index: 9;
+  bottom: 0;
+}
+.post-featured-style .post-title a {
+  color: #fff;
+}
+.post-featured-style .post-meta span {
+  color: #fff;
+}
+.post-featured-style .post-meta a {
+  color: #fff;
+}
+.post-featured-style:after {
+  position: absolute;
+  content: "";
+  left: 0px;
+  top: 0px;
+  width: 100%;
+  height: 100%;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.4);
+}
+
